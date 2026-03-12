@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 import {
   Home,
-  Dragon,
+  Zap,
   List,
   Users,
   Search,
@@ -16,7 +16,7 @@ import {
 
 const navItems = [
   { href: '/', label: '首页', icon: Home },
-  { href: '/dragons', label: '龙头战法', icon: Dragon },
+  { href: '/dragons', label: '龙头战法', icon: Zap },
   { href: '/dragon-list', label: '龙头股', icon: List },
   { href: '/insider', label: '游资动向', icon: Users },
   { href: '/analysis', label: '个股分析', icon: TrendingUp },
@@ -33,7 +33,7 @@ export function Sidebar() {
       <div className="p-6 border-b border-border">
         <Link href="/" className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
-            <Dragon className="w-6 h-6 text-white" />
+            <Zap className="w-6 h-6 text-white" />
           </div>
           <div>
             <h1 className="font-bold text-lg">龙头战法</h1>

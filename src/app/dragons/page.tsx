@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Dragon, ChevronRight, BookOpen, Users, TrendingUp, Target } from 'lucide-react'
+import { Zap, ChevronRight, BookOpen, Users, TrendingUp, Target } from 'lucide-react'
 
 const dragonMasters = [
   {
@@ -58,7 +58,7 @@ export default function DragonsPage() {
       <div className="bg-background-card rounded-xl p-6 border border-border">
         <div className="flex items-start gap-4">
           <div className="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center">
-            <Dragon className="w-6 h-6 text-primary" />
+            <Zap className="w-6 h-6 text-primary" />
           </div>
           <div>
             <h2 className="text-lg font-semibold mb-2">什么是龙头战法？</h2>

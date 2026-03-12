@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 import {
   Home,
-  Dragon,
+  Zap,
   List,
   Users,
   Search,
@@ -15,7 +15,7 @@ import {
 
 const navItems = [
   { href: '/', label: '首页', icon: Home },
-  { href: '/dragons', label: '龙头战法', icon: Dragon },
+  { href: '/dragons', label: '龙头战法', icon: Zap },
   { href: '/dragon-list', label: '龙头股', icon: List },
   { href: '/insider', label: '游资动向', icon: Users },
   { href: '/analysis', label: '个股分析', icon: TrendingUp },
