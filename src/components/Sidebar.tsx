@@ -8,10 +8,10 @@ import {
   Zap,
   List,
   Users,
-  Search,
   Settings,
   TrendingUp,
   BookOpen,
+  Wallet,
 } from 'lucide-react'
 
 const navItems = [
@@ -19,9 +19,9 @@ const navItems = [
   { href: '/dragons', label: '龙头战法', icon: Zap },
   { href: '/dragon-list', label: '龙头股', icon: List },
   { href: '/insider', label: '游资动向', icon: Users },
+  { href: '/portfolio', label: '投资组合', icon: Wallet },
   { href: '/analysis', label: '个股分析', icon: TrendingUp },
   { href: '/knowledge', label: '知识库', icon: BookOpen },
-  { href: '/search', label: '搜索', icon: Search },
 ]
 
 export function Sidebar() {

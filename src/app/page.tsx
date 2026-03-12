@@ -3,8 +3,21 @@ import { DragonOverview } from '@/components/DragonOverview'
 import { DragonList } from '@/components/DragonList'
 import { InsiderList } from '@/components/InsiderList'
 import { QuickAnalysis } from '@/components/QuickAnalysis'
+import { Calendar, Clock } from 'lucide-react'
 
 export default function Home() {
+  const now = new Date()
+  const dateStr = now.toLocaleDateString('zh-CN', { 
+    year: 'numeric', 
+    month: 'long', 
+    day: 'numeric',
+    weekday: 'long'
+  })
+  const timeStr = now.toLocaleTimeString('zh-CN', { 
+    hour: '2-digit', 
+    minute: '2-digit' 
+  })
+
   return (
     <div className="space-y-6 animate-fade-in">
       {/* Header */}
@@ -14,8 +27,18 @@ export default function Home() {
             股票龙头战法系统
           </h1>
           <p className="text-text-secondary text-sm mt-1">
-            游资动向 · 龙虎榜数据 · 智能分析
+            游资动向 · 龙虎榜数据 · 智能分析 · 量化交易
           </p>
+        </div>
+        <div className="flex items-center gap-4 text-sm text-text-secondary">
+          <div className="flex items-center gap-2">
+            <Calendar className="w-4 h-4" />
+            <span>{dateStr}</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <Clock className="w-4 h-4" />
+            <span>{timeStr}</span>
+          </div>
         </div>
       </div>
 

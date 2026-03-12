@@ -8,19 +8,17 @@ import {
   Zap,
   List,
   Users,
-  Search,
   TrendingUp,
   BookOpen,
+  Wallet,
 } from 'lucide-react'
 
 const navItems = [
   { href: '/', label: '首页', icon: Home },
-  { href: '/dragons', label: '龙头战法', icon: Zap },
-  { href: '/dragon-list', label: '龙头股', icon: List },
-  { href: '/insider', label: '游资动向', icon: Users },
-  { href: '/analysis', label: '个股分析', icon: TrendingUp },
-  { href: '/knowledge', label: '知识库', icon: BookOpen },
-  { href: '/search', label: '搜索', icon: Search },
+  { href: '/dragons', label: '龙头', icon: Zap },
+  { href: '/dragon-list', label: '龙股', icon: List },
+  { href: '/insider', label: '游资', icon: Users },
+  { href: '/portfolio', label: '组合', icon: Wallet },
 ]
 
 export function Navbar() {
